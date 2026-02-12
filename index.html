@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catherine Laguda | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/CTGL_LOGO.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Gradient -->
+        <div class="background-gradient"></div>
+        
+        <!-- Header -->
+        <header class="header">
+            <a href="index.html" class="logo">Tyra.dev</a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="dark-mode-toggle" id="darkModeToggle">
+                <div class="dark-mode-slider">
+                    <i class="fas fa-sun"></i>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav-backdrop" id="mobileBackdrop"></div>
+        <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+            <button class="mobile-close" id="mobileCloseBtn" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="project.html">Projects</a>
+            <a href="resume.html">Resume</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="intro-text">
+                <h1>Hi, I'm <span class="highlight">Catherine Tyra Laguda</span></h1>
+                <div class="subtitle">Aspiring Front-End Web Developer</div>
+                <p class="description">
+                    Passionate about creating clean, user-friendly, and responsive web experiences using modern technologies.
+                </p>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                </div>
+                
+                <div class="buttons">
+                    <a href="contact.html" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i>
+                        Hire Me
+                    </a>
+                    <a href="project.html" class="btn btn-secondary">
+                        <i class="fas fa-code"></i>
+                        View Projects
+                    </a>
+                </div>
+            </div>
+            
+            <div class="profile-image-container">
+                <div class="profile-image">
+                    <img src="images/mainpic.jpg" alt="Catherine Tyra Laguda">
+                </div>
+                <div class="profile-decoration"></div>
+                
+                <!-- FLOATING ICONS -->
+                <div class="floating-icon html">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <div class="floating-icon css">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <div class="floating-icon figma">
+                    <i class="fab fa-figma"></i>
+                </div>
+                <div class="floating-icon wordpress">
+                    <i class="fab fa-wordpress"></i>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Tyra.dev</div>
+                    <p class="footer-description">
+                        Aspiring Front-End Developer passionate about creating clean, responsive, and modern digital experiences. Currently exploring innovative technologies and building meaningful projects.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="project.html">Projects</a>
+                        <a href="resume.html">Resume</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/catherinelaguda/" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/mncathh" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tyralaguda@gmail.com" target="_blank" class="social-icon" title="Email me">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">© 2025 Catherine Tyra Laguda. All Rights Reserved.</div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catherine Laguda | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/CTGL_LOGO.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Gradient -->
+        <div class="background-gradient"></div>
+        
+        <!-- Header -->
+        <header class="header">
+            <a href="index.html" class="logo">Tyra.dev</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <div class="dark-mode-toggle" id="darkModeToggle">
+                <div class="dark-mode-slider">
+                    <i class="fas fa-sun"></i>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav-backdrop" id="mobileBackdrop"></div>
+        <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+            <button class="mobile-close" id="mobileCloseBtn" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="project.html">Projects</a>
+            <a href="resume.html">Resume</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Connect</h2>
+                    <h1 class="section-title">Let's <span>Talk!</span></h1>
+                    <p>Got a project in mind or just want to connect? Send me a message through the form or reach out on my socials. I usually reply within 24 hours.</p>
+                    
+                    <ul class="details-list">
+                        <li><i class="fas fa-envelope"></i> tyralaguda@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +63 919 264 1943</li>
+                        <li><i class="fas fa-location-dot"></i> San Fernando, Pampanga</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-form-card">
+                    <form id="contactForm" action="https://formspree.io/f/xgolvoyb" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submitBtn">Send Message</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Tyra.dev</div>
+                    <p class="footer-description">
+                        Aspiring Front-End Developer passionate about creating clean, responsive, and modern digital experiences. Currently exploring innovative technologies and building meaningful projects.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="project.html">Projects</a>
+                        <a href="resume.html">Resume</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/catherinelaguda/" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/mncathh" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tyralaguda@gmail.com" target="_blank" class="social-icon" title="Email me">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">© 2025 Catherine Tyra Laguda. All Rights Reserved.</div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

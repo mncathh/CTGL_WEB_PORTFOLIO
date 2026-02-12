@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catherine Laguda | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/CTGL_LOGO.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resume.css">
+</head>
+<body>
+    <div class="container">
+        <div class="background-gradient"></div>
+
+        <!-- HEADER WITH HAMBURGER -->
+        <header class="header">
+            <a href="index.html" class="logo">Tyra.dev</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="resume.html" class="active">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="dark-mode-toggle" id="darkModeToggle">
+                <div class="dark-mode-slider"><i class="fas fa-sun"></i></div>
+            </div>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- ADDED MOBILE NAVIGATION -->
+        <div class="mobile-nav-backdrop" id="mobileBackdrop"></div>
+        <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+            <button class="mobile-close" id="mobileCloseBtn" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="project.html">Projects</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <main class="main-content">
+            <div class="resume-top-bar">
+                <h1 class="section-title">My <span>Resume</span></h1>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <!-- Direct download button -->
+                    <button id="downloadResumeBtn" class="download-btn">
+                        <i class="fas fa-file-pdf"></i> Download Resume
+                    </button>
+                </div>
+            </div>
+
+            <div class="resume-grid">
+                <div class="left-col">
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-bullseye"></i> Career Objective</h2>
+                        <p>Aspiring Front-End Web Developer with over three years of hands-on experience in academic and personal projects. Proficient in building clean, responsive, and user-centric websites using HTML, CSS, and JavaScript. My goal is to apply my design-focused approach and problem-solving skills to a professional development team while continuing to master modern web technologies.</p>
+                    </section>
+
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-briefcase"></i> Experience</h2>
+                        <div class="resume-item">
+                            <span class="date">Upwork | Freelance</span>
+                            <h4>Graphic Designer</h4>
+                            <p>• Designed graphic presentations and learning materials for web and mobile platforms.</p>
+                            <p>• Created visual assets using Canva with a focus on clarity and usability.</p>
+                        </div>
+                        <div class="resume-item">
+                            <span class="date">Personal & Academic Projects</span>
+                            <h4>Student Web Developer</h4>
+                            <p>• Developed responsive websites using HTML, CSS, and JavaScript.</p>
+                            <p>• Designed user interfaces using Figma and Canva to bridge the gap between design and code.</p>
+                        </div>
+                    </section>
+
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-graduation-cap"></i> Education</h2>
+                        <div class="resume-item">
+                            <span class="date">2023 - Present</span>
+                            <h4>BS in Information Technology – Web Development</h4>
+                            <p>Holy Angel University - Angeles City</p>
+                            <div class="honor-tag"><i class="fas fa-star"></i> President's List: 1st Year (1st Sem)</div><br>
+                            <div class="honor-tag"><i class="fas fa-award"></i> Dean's List: 1st Year (2nd Sem), 2nd Year (1st & 2nd Sem)</div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="right-col">
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-code"></i> Technical Skills</h2>
+                        <div class="skills-container">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">Wordpress</span>
+                            <span class="skill-tag">MongoDB</span>
+                        </div>
+                    </section>
+
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-tools"></i> Tools & Tech</h2>
+                        <div class="skills-container">
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Canva</span>
+                            <span class="skill-tag">Capcut</span>
+                        </div>
+                    </section>
+
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-certificate"></i> Certifications</h2>
+                        <div class="cert-item"><i class="fas fa-check-circle cert-icon"></i><div><strong>CompTIA ITF+ Certified</strong></div></div>
+                        <div class="cert-item"><i class="fas fa-check-circle cert-icon"></i><div><strong>JavaScript Essentials 1</strong><br><small>Cisco</small></div></div>
+                        <div class="cert-item"><i class="fas fa-check-circle cert-icon"></i><div><strong>CCNA: Intro to Networks</strong><br><small>Cisco</small></div></div>
+                        <div class="cert-item"><i class="fas fa-check-circle cert-icon"></i><div><strong>Responsive Web Design</strong><br><small>freeCodeCamp</small></div></div>
+                        <div class="cert-item"><i class="fas fa-check-circle cert-icon"></i><div><strong>Back End Dev & APIs</strong><br><small>freeCodeCamp</small></div></div>
+                    </section>
+
+                    <section class="resume-card">
+                        <h2 class="resume-section-title"><i class="fas fa-heart"></i> Soft Skills</h2>
+                        <div class="skills-container">
+                            <span class="skill-tag">Problem-solving</span>
+                            <span class="skill-tag">Time Management</span>
+                            <span class="skill-tag">Team Leadership</span>
+                            <span class="skill-tag">Communication</span>
+                            <span class="skill-tag">Creativity</span>
+                            <span class="skill-tag">Organized</span>
+                            <span class="skill-tag">Adaptability</span>
+                            <span class="skill-tag">Critical Thinking</span>
+                            <span class="skill-tag">Willingness to Learn</span>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Tyra.dev</div>
+                    <p class="footer-description">
+                        Aspiring Front-End Developer passionate about creating clean, responsive, and modern digital experiences. Currently exploring innovative technologies and building meaningful projects.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="project.html">Projects</a>
+                        <a href="resume.html">Resume</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/catherinelaguda/" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/mncathh" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a 
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=tyralaguda@gmail.com" target="_blank" class="social-icon" title="Email me"
+                        >
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">© 2025 Catherine Tyra Laguda. All Rights Reserved.</div>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

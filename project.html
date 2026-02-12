@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catherine Laguda | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fredoka+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="images/CTGL_LOGO.png" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Gradient -->
+        <div class="background-gradient"></div>
+        
+        <!-- Header WITH HAMBURGER -->
+        <header class="header">
+            <a href="index.html" class="logo">Tyra.dev</a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html" class="active">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="dark-mode-toggle" id="darkModeToggle">
+                <div class="dark-mode-slider">
+                    <i class="fas fa-sun"></i>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </header>
+
+        <!-- ADDED MOBILE NAVIGATION -->
+        <div class="mobile-nav-backdrop" id="mobileBackdrop"></div>
+        <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+            <button class="mobile-close" id="mobileCloseBtn" aria-label="Close menu">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="project.html" class="active">Projects</a>
+            <a href="resume.html">Resume</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Projects Header -->
+            <div class="projects-header">
+                <h2 class="section-subtitle">My Work</h2>
+                <h1 class="section-title">Featured <span>Projects</span></h1>
+                <p class="projects-description">
+                    Click on any project to see detailed information, multiple screenshots, features, and technologies used. Each project showcases different aspects of my web development skills.
+                </p>
+            </div>
+            
+            <!-- Projects Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1: Dental Clinic Website -->
+                <div class="project-card" data-project="dental">
+                    <div class="project-image">
+                        <img src="images/BDS_HOME.png" alt="Dental Clinic Website">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Buencamino Dental Clinic Website</h3>
+                        <p class="project-description">
+                            A responsive website project showcasing dental services, designed for accessibility and a clean, user-friendly experience.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://mncathh.github.io/Buencamino-Dental-Specialist/index.html" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-eye"></i>
+                                View Live
+                            </a>
+                            <a href="https://github.com/mncathh/Buencamino-Dental-Specialist.git" target="_blank" class="btn btn-secondary">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Printing Shop Website -->
+                <div class="project-card" data-project="printing">
+                    <div class="project-image">
+                        <img src="images/LML_HOME.png" alt="Printing Shop Website">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">LML Art n Sign - Printing Shop Website</h3>
+                        <p class="project-description">
+                            A responsive website for a local printing shop showcasing services, products, blogs, and contact information.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">WordPress</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://lmlartsnsign.com/" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-eye"></i>
+                                View Live
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3: Coffee Shop Website -->
+                <div class="project-card" data-project="coffee">
+                    <div class="project-image">
+                        <img src="images/SINGKU_HOME.png" alt="Coffee Shop Website">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Singku Cafe - Coffee Shop Website</h3>
+                        <p class="project-description">
+                            A responsive website showcasing the café menu and features, allowing users to add orders and contact the café.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://mncathh.github.io/Singku-Cafe-/index.html" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-eye"></i>
+                                View Live
+                            </a>
+                            <a href="https://github.com/mncathh/Singku-Cafe-.git" target="_blank" class="btn btn-secondary">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Nail & Lashes Salon Website -->
+                <div class="project-card" data-project="glamtips">
+                    <div class="project-image">
+                        <img src="images/GLAMTIPS_HOME.png" alt="Beauty Salon Website">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">GlamTips - Nail & Lashes Salon Website</h3>
+                        <p class="project-description">
+                            A web application that allows users to browse beauty services, manage staff schedules, and book appointments online.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/mncathh/6WCSERVER-WD-20X-GlamTips.git" target="_blank" class="btn btn-secondary">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Route Guide Website -->
+                <div class="project-card" data-project="jeepneygo">
+                    <div class="project-image">
+                        <img src="images/JeepneyGo_HOME.png" alt="Route Guide Website">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">JeepneyGo - Route Guide Application</h3>
+                        <p class="project-description">
+                            Flutter-based app that helps Angeles City commuters navigate jeepney routes using landmarks and offline access.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/mncathh/JeepneyGo.git" target="_blank" class="btn btn-secondary">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Project 6: Subscription Application -->
+                <div class="project-card" data-project="watchflix">
+                    <div class="project-image">
+                        <img src="images/watchflix_HOME.png" alt="Subscription Application">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Watchflix - Subscription Application</h3>
+                        <p class="project-description">
+                            A Java console app for managing subscriptions with history, status, and error-handling features.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/mncathh/WATCHFLIX-SUBSCRIPTION-APPLICATION.git" target="_blank" class="btn btn-secondary">
+                                <i class="fab fa-github"></i>
+                                Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Tyra.dev</div>
+                    <p class="footer-description">
+                        Aspiring Front-End Developer passionate about creating clean, responsive, and modern digital experiences. Currently exploring innovative technologies and building meaningful projects.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="project.html">Projects</a>
+                        <a href="resume.html">Resume</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-heading">Connect With Me</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/catherinelaguda/" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/mncathh" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a 
+                        href="https://mail.google.com/mail/?view=cm&fs=1&to=tyralaguda@gmail.com" target="_blank" class="social-icon" title="Email me"
+                        >
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">© 2025 Catherine Tyra Laguda. All Rights Reserved.</div>
+        </footer>
+        
+        <!-- PROJECT MODAL -->
+        <div class="modal-overlay" id="projectModal">
+            <div class="modal-container">
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="modal-content" id="modalContent">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
