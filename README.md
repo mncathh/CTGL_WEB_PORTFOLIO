@@ -1,10 +1,10 @@
 # CTGL_WEB_PORTFOLIO
 A responsive personal web portfolio showcasing my projects, skills, and experience as a Web Development student.
 
-##🌐 About
+## 🌐 About
 This portfolio highlights my academic and personal web development projects, reflecting my minimalist design style and strong focus on responsiveness and user experience, as I pursue internship opportunities in web development.
 
-##✨ Features
+## ✨ Features
 - 📱 Fully Responsive Design (Desktop, Tablet, Mobile)
 - 🌗 Light / Dark Mode Toggle
 - 📄 Downloadable Resume
@@ -13,11 +13,11 @@ This portfolio highlights my academic and personal web development projects, ref
 - 📂 Project Showcase Section
 - 📬 Contact Section with Email Integration
 
-##🛠️ Built With
+## 🛠️ Built With
 - HTML
 - CSS
 - JavaScript
 - Responsive Design Principles
 
-##📬 Contact
+## 📬 Contact
 Open for collaborations, internships, and web development opportunities.
